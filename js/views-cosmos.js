@@ -144,10 +144,10 @@
     return '' +
       '<section class="card portal" id="birthdayPortal">' +
         '<div class="portal-banner">' +
-          '<div class="portal-date"><span class="pd-day">09</span><span class="pd-month">AUG<br>2027</span><span class="pd-age">27 → 28</span></div>' +
+          '<div class="portal-date"><span class="pd-day">09</span><span class="pd-month">AUG<br>2027</span><span class="pd-age">26 → 27</span></div>' +
           '<div class="portal-copy">' +
             '<span class="eyebrow">THE BIRTHDAY PORTAL · SUN-SIGN READING</span>' +
-            '<h2>You turn 28 under a First Quarter Moon — and Saturn stops to take notes.</h2>' +
+            '<h2>You turn 27 under a First Quarter Moon — and Saturn stops to take notes.</h2>' +
             '<p>Because only your birthday (9 August) is known, this is a <strong>Leo Sun-sign</strong> reading, not a full natal chart. It tracks what the sky is doing to your birthday Sun at ' + T.esc(P.sunDegreeLabel) + ' Leo in 2027, which is enough to time the year honestly without inventing a birth chart.</p>' +
           '</div>' +
         '</div>' +
@@ -159,7 +159,7 @@
             '<div class="pf-item"><span class="eyebrow">TOTAL SOLAR ECLIPSE</span><strong>2 Aug 2027 · Leo 9°55′</strong><small>Seven days before your birthday, on your Sun-sign axis. A reset of identity and self-presentation; keep 30 Jul–5 Aug spacious.</small></div>' +
           '</div>' +
           '<div class="portal-read">' +
-            '<h3>Three transits that shape your 28th year</h3>' +
+            '<h3>Three transits that shape your 27th year</h3>' +
             '<div class="pr-item"><span class="pr-tag">JUPITER IN LEO · UNTIL 26 JUL</span><p>Jupiter entered Leo in mid-2026 and is still in your sign through most of the first half of 2027. It met your birthday Sun exactly on ' + T.esc(conj) + ', and its closest 2027 pass is on <strong>' + T.esc(T.fmtDateShort(jc.date)) + '</strong> at ' + T.esc(jc.jupiterSign + ' ' + jc.jupiterDegLabel) + ' — an orb of only ' + T.esc(jc.orbLabel) + (jw ? '. It is within 1° of your Sun from ' + T.esc(T.fmtRange(jw.start, jw.end)) + ' (' + jw.startTime + ' – ' + jw.endTime + ' IST)' : '') + '.</p><p class="pr-use"><strong>Use it:</strong> April is your window to ask, apply, pitch and be seen. Jupiter in Leo rewards visible courage — but Jupiter stations direct that day, so the luck is in the asking, not in waiting for a sign.</p></div>' +
             '<div class="pr-item"><span class="pr-tag">SATURN TRINE SUN · 29 MAR</span><p>Saturn in Aries trines your Leo Sun exactly on <strong>' + T.esc(T.fmtDateShort(st.date)) + '</strong> at ' + st.time + ' IST (retrograde, and the only exact pass in 2027; trine dates in the data: ' + T.esc(trines) + ').</p><p class="pr-use"><strong>Use it:</strong> Structure feels supportive in late March. Lock the CV, the target list and the emergency-fund plan; then Saturn stations retrograde on your birthday to make you re-check every commitment you made.</p></div>' +
             '<div class="pr-item"><span class="pr-tag">ECLIPSES ON THE LEO–AQUARIUS AXIS</span><p>With a Leo Sun, the 6 Feb and 21 Feb eclipses fall in your opposite-sign money/other-people axis (Aquarius) and your 2nd house of income (Virgo); the 2 Aug total solar eclipse lands in Leo itself, and the 17 Aug lunar eclipse in Aquarius closes the chapter. The 18 Jul lunar eclipse in Capricorn touches your 6th house of work and health.</p><p class="pr-use"><strong>Use it:</strong> February is for reworking money systems and role fit, not launching. August is for identity reset: decide who 28-year-old you is by what he commits to, not by what he announces.</p></div>' +

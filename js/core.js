@@ -6,7 +6,10 @@
   const A = window.ASTRO;
 
   T.YEAR = 2027;
+  T.BIRTH_YEAR = 2000;          // born 2000 → turns 27 on 9 Aug 2027
   T.BIRTHDAY = '2027-08-09';
+  T.AGE_BEFORE = 26;            // until 8 Aug 2027
+  T.AGE_TURNS = 27;             // from 9 Aug 2027
   T.STORAGE_KEY = 'twentyseven-2027-v1';
   T.MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   T.MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -65,7 +68,7 @@
     const y = year || parseInt(date.slice(0, 4), 10);
     return T.diffDays(date, y + '-01-01') + 1;
   };
-  T.ageOnDate = function (date) { return date < T.BIRTHDAY ? 27 : 28; };
+  T.ageOnDate = function (date) { return date < T.BIRTHDAY ? T.AGE_BEFORE : T.AGE_TURNS; };
   T.ruleOfDay = function (date) { return ((T.dayOfYear(date) - 1) % 27 + 27) % 27 + 1; };
   T.clamp = function (n, lo, hi) { return Math.max(lo, Math.min(hi, n)); };
 
@@ -498,7 +501,7 @@
       if (w.shadowStartDate) ev.push({ date: w.shadowStartDate, time: w.shadowStartTime, title: 'Mercury enters retrograde shadow', kind: 'shadow', cat: 'mercury', planet: 'me', glyph: '☿', sub: 'prep for ' + T.fmtDateShort(w.start) + ' Rx · ' + w.shadowStartTime + ' IST' });
       if (w.shadowEndDate) ev.push({ date: w.shadowEndDate, time: w.shadowEndTime, title: 'Mercury leaves retrograde shadow', kind: 'shadow', cat: 'mercury', planet: 'me', glyph: '☿', sub: 'clear after ' + T.fmtDateShort(w.end) + ' direct · ' + w.shadowEndTime + ' IST' });
     });
-    ev.push({ date: T.BIRTHDAY, time: '', title: 'Birthday reset — you turn 28', kind: 'birthday', cat: 'personal', planet: 'su', glyph: '☉', sub: 'First Quarter Moon · Saturn stations Rx 23:36 IST' });
+    ev.push({ date: T.BIRTHDAY, time: '', title: 'Birthday reset — you turn 27', kind: 'birthday', cat: 'personal', planet: 'su', glyph: '☉', sub: 'First Quarter Moon · Saturn stations Rx 23:36 IST' });
     ev.sort(function (a, b) { return (a.date + (a.time || '00:00')).localeCompare(b.date + (b.time || '00:00')); });
     astroEventsCache = ev;
     return ev;
@@ -599,8 +602,8 @@
         mode: 'pre',
         kicker: 'PRE-FLIGHT · ' + d + ' DAY' + (d === 1 ? '' : 'S') + ' TO 2027',
         big: String(d), bigLabel: 'days until 2027', ringPct: 0, pill: '0% of 2027',
-        birthdayNote: 'in ' + toBday + ' days · you turn 28',
-        ageLine: '27 now → 28 on 9 Aug 2027',
+        birthdayNote: 'in ' + toBday + ' days · you turn 27',
+        ageLine: '26 now → 27 on 9 Aug 2027',
       };
     }
     if (today <= end) {
@@ -610,15 +613,15 @@
         mode: 'during',
         kicker: 'DAY ' + day + ' OF 365 · ' + pct + '% OF 2027',
         big: String(day), bigLabel: 'day of 2027', ringPct: pct, pill: pct + '% elapsed',
-        birthdayNote: toBday > 0 ? 'in ' + toBday + ' days · you turn 28' : (toBday === 0 ? 'today · you turn 28' : 'passed · you are 28'),
-        ageLine: toBday > 0 ? '27 now → 28 on 9 Aug 2027' : '28 since 9 Aug 2027',
+        birthdayNote: toBday > 0 ? 'in ' + toBday + ' days · you turn 27' : (toBday === 0 ? 'today · you turn 27' : 'passed · you are 27'),
+        ageLine: toBday > 0 ? '26 now → 27 on 9 Aug 2027' : '27 since 9 Aug 2027',
       };
     }
     return {
       mode: 'after',
       kicker: 'DEBRIEF · 2027 IS IN THE BOOKS',
       big: '365', bigLabel: 'days lived', ringPct: 100, pill: '100% elapsed',
-      birthdayNote: 'You turned 28 on 9 Aug 2027',
+      birthdayNote: 'You turned 27 on 9 Aug 2027',
       ageLine: 'Next chapter: 2028',
     };
   };

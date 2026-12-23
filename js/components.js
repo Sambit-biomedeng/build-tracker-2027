@@ -65,8 +65,8 @@
     const d = bc.days;
     const daysText = d === 0 ? 'Today' : d + (d === 1 ? ' day' : ' days');
     let line;
-    if (today <= T.BIRTHDAY) line = 'Leo 16°29′ · age 27 → 28';
-    else if (today <= '2027-12-31') line = 'Leo 16°29′ · age 28';
+    if (today <= T.BIRTHDAY) line = 'Leo 16°29′ · age 26 → 27';
+    else if (today <= '2027-12-31') line = 'Leo 16°29′ · age 27';
     else line = 'Next birthday · 9 Aug 2028';
     return '<div class="side-bday-top"><span class="eyebrow">BIRTHDAY RESET</span><span class="side-bday-days">' + T.esc(daysText) + '</span></div>' +
       '<strong class="side-bday-date">09 AUG 2027</strong>' +

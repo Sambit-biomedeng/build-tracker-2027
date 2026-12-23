@@ -71,10 +71,10 @@
 
         '<section class="card letter-card">' +
           '<div class="letter-grid">' +
-            '<div><span class="eyebrow">THE YEAR-END LETTER</span><h2>Dear 28-year-old me,</h2><p class="section-lede">Write it now, before the year gets loud. Then open it again on 31 December 2027 — or on the birthday you turn 28. Tell him what you want to be true by the time he reads it, and what you refuse to trade away.</p>' +
+            '<div><span class="eyebrow">THE YEAR-END LETTER</span><h2>Dear 27-year-old me,</h2><p class="section-lede">Write it now, before the year gets loud. Then open it again on 31 December 2027 — or on the birthday you turn 27. Tell him what you want to be true by the time he reads it, and what you refuse to trade away.</p>' +
               '<ul class="letter-prompts"><li>What did I build in 2027 that will still matter in 2030?</li><li>What did I stop negotiating with?</li><li>What am I proud of that nobody saw?</li><li>What would my 18-year-old self cheer for?</li></ul>' +
             '</div>' +
-            '<label class="field"><span>Your letter <em id="letterCount">' + (T.state.yearLetter || '').length + ' characters</em></span><textarea data-bind="year-letter" rows="12" placeholder="Dear 28-year-old me,\n\nBy the time you read this...">' + T.esc(T.state.yearLetter) + '</textarea></label>' +
+            '<label class="field"><span>Your letter <em id="letterCount">' + (T.state.yearLetter || '').length + ' characters</em></span><textarea data-bind="year-letter" rows="12" placeholder="Dear 27-year-old me,\n\nBy the time you read this...">' + T.esc(T.state.yearLetter) + '</textarea></label>' +
           '</div>' +
         '</section>' +
 

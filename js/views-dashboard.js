@@ -43,7 +43,7 @@
         '<div class="hero-copy">' +
           '<div class="kicker"><span class="kicker-dot"></span>' + T.esc(hs.kicker) + '</div>' +
           '<h1>Three builds.<br>Twenty-seven rules.<br><em>One year.</em></h1>' +
-          '<p class="hero-lede">A 2027 operating system for a 27-year-old in corporate: build wealth that compounds, health that carries you, and a job switch on your terms — with <strong>9 August</strong> as the hinge.</p>' +
+          '<p class="hero-lede">A 2027 operating system for a 26-year-old in corporate turning 27: build wealth that compounds, health that carries you, and a job switch on your terms — with <strong>9 August</strong> as the hinge.</p>' +
           '<div class="hero-actions">' +
             '<button class="btn btn-primary" data-nav="calendar">Open the year map ' + T.icons.arrow + '</button>' +
             '<button class="btn btn-ghost" data-nav="rules">Read the 27 rules</button>' +

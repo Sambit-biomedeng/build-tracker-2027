@@ -58,7 +58,7 @@
                 '<span><i class="lg-swatch tone-clear"></i>Clear window</span>' +
                 '<span>' + T.moonSVG(0.3, 13) + ' Moon phase</span>' +
                 '<span><i class="rx-dot p-me"></i> Retrograde planet</span>' +
-                '<span><span class="age-badge">28</span> Birthday</span>' +
+                '<span><span class="age-badge">27</span> Birthday</span>' +
               '</div>' +
             '</div>' +
             buildMonthBrief(mk) +
@@ -85,7 +85,7 @@
     if (isToday) cls.push('is-today');
 
     let aria = T.fmtDateLong(date) + '. ' + ti.label;
-    if (isBday) aria += '. Birthday — you turn 28';
+    if (isBday) aria += '. Birthday — you turn 27';
     if (eclipse) aria += '. ' + eclipse.kind;
     if (rx.length) aria += '. Retrograde: ' + rx.map(function (w) { return w.name; }).join(', ');
     if (events.length) aria += '. ' + events.length + ' personal item' + (events.length > 1 ? 's' : '');
@@ -98,7 +98,7 @@
 
     return '<button class="' + cls.join(' ') + '" data-action="select-day" data-date="' + date + '" aria-pressed="' + isSel + '" aria-label="' + T.esc(aria) + '">' +
       '<span class="cal-cell-top"><span class="cal-num">' + d.getDate() + '</span><span class="cal-flags">' +
-        (isBday ? '<span class="age-badge">28</span>' : '') +
+        (isBday ? '<span class="age-badge">27</span>' : '') +
         (eclipse ? '<span class="eclipse-flag" title="' + T.esc(eclipse.kind) + '">' + (eclipse.type === 'solar' ? '◉' : '◐') + '</span>' : '') +
       '</span></span>' +
       '<span class="cal-cell-mid">' + eventHTML + '</span>' +
@@ -201,7 +201,7 @@
     return '' +
       '<div class="dp-head">' +
         '<div><span class="eyebrow">SELECTED DAY · ' + T.esc(phase.name).toUpperCase() + '</span><h2>' + T.WEEKDAYS_LONG[d.getDay()] + ', <em>' + d.getDate() + ' ' + T.MONTHS[d.getMonth()] + '</em></h2>' +
-          '<p class="dp-meta">' + d.getFullYear() + ' · ' + (isBday ? 'Birthday · age 28' : 'Age ' + T.ageOnDate(date)) + ' · Day ' + T.dayOfYear(date) + ' of 365</p></div>' +
+          '<p class="dp-meta">' + d.getFullYear() + ' · ' + (isBday ? 'Birthday · age 27' : 'Age ' + T.ageOnDate(date)) + ' · Day ' + T.dayOfYear(date) + ' of 365</p></div>' +
         '<div class="dp-nav"><button class="icon-btn icon-btn-sm" data-action="select-prev-day" aria-label="Previous day"' + (canPrev ? '' : ' disabled') + '>←</button><button class="icon-btn icon-btn-sm" data-action="select-next-day" aria-label="Next day"' + (canNext ? '' : ' disabled') + '>→</button></div>' +
       '</div>' +
 
@@ -210,7 +210,7 @@
         '<p>' + T.esc(ti.description) + '</p>' +
       '</div>' +
 
-      (isBday ? '<div class="dp-birthday"><span class="eyebrow">BIRTHDAY · AGE 28</span><strong>You turn 28 today.</strong><p>First Quarter Moon in Scorpio · Sun at 16°29′ Leo · Saturn stations retrograde at 23:36 IST tonight. Review, celebrate, set intentions — do not launch.</p><button class="text-link" data-action="open-birthday">Full birthday brief →</button></div>' : '') +
+      (isBday ? '<div class="dp-birthday"><span class="eyebrow">BIRTHDAY · AGE 27</span><strong>You turn 27 today.</strong><p>First Quarter Moon in Scorpio · Sun at 16°29′ Leo · Saturn stations retrograde at 23:36 IST tonight. Review, celebrate, set intentions — do not launch.</p><button class="text-link" data-action="open-birthday">Full birthday brief →</button></div>' : '') +
 
       (eclipse ? '<div class="dp-eclipse"><span class="eclipse-flag">' + (eclipse.type === 'solar' ? '◉' : '◐') + '</span><div><strong>' + T.esc(eclipse.kind) + ' · ' + T.esc(eclipse.signName) + ' ' + T.esc(eclipse.degLabel) + '</strong><span>Exact at ' + eclipse.time + ' IST · keep ±3 days light</span></div></div>' : '') +
 

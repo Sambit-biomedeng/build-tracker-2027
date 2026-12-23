@@ -1,6 +1,6 @@
 # 27/27 — The 2027 Build Tracker
 
-A private, browser-based operating system for **2027**: three builds, twenty-seven rules, one year — anchored to a birthday on **9 August** (age 27 → 28) and mapped against the sky of 2027 (retrogrades, stations, eclipses, moon phases, void-of-course Moon), all in **IST**.
+A private, browser-based operating system for **2027**: three builds, twenty-seven rules, one year — anchored to a birthday on **9 August** (born 2000 — turning 27 on 9 Aug 2027) and mapped against the sky of 2027 (retrogrades, stations, eclipses, moon phases, void-of-course Moon), all in **IST**.
 
 > **Three builds.** Building Wealth · Building Health · Switching Job.
 > **Twenty-seven rules.** Your rules, word for word.
@@ -17,7 +17,7 @@ A private, browser-based operating system for **2027**: three builds, twenty-sev
 | **03 Three Builds** | A north-star metric with progress bar and unit for each build, a deadline, phase-by-phase plan, editable milestone checklist, and a goal statement. |
 | **04 Year Map** | A real 2027 calendar with moon phase, moon sign, retrograde dots, eclipse flags, stations and your own dates on each day. Click any day for a full briefing: "Clear window / Proceed with checks / Review & buffer", retrograde stack, void-of-course Moon windows, guidance, and the rule for the day. Add your own events and a monthly intention. |
 | **05 Cosmos** | The astro desk: Mercury's three retrograde cycles with shadow dates, a full-year retrograde Gantt chart (8 planets, birthday line, eclipse ticks), the five eclipses, the one-page version, the **Birthday Portal** (Leo Sun-sign reading for 9 Aug 2027), a retrograde playbook, mid-month planetary positions, and a filterable sky log. |
-| **06 Review** | Year in numbers, four quarterly debriefs with score, a letter to your 28-year-old self, and backup / import / print / reset. |
+| **06 Review** | Year in numbers, four quarterly debriefs with score, a letter to your 27-year-old self, and backup / import / print / reset. |
 
 It also works as a **phone app**: below 1080px the sidebar becomes a sticky top bar with scrollable tabs.
 
@@ -50,7 +50,7 @@ This is a **reflective planning heuristic**, not a prediction or a command. The 
 - **Facts:** positions are calculated with the **Swiss Ephemeris** (`pyswisseph`), **geocentric**, **tropical** zodiac, for **Asia/Kolkata (IST, UTC+05:30)**. Stations, stations-direct, sign ingresses, lunations, eclipses (with eclipse type and degree), the five personal-planet retrograde cycles plus outer-planet background retrograde, Mercury pre/post shadow windows, and void-of-course Moon windows are all computed in `scripts/build_astro_data.py` → `astro-data.js`.
 - **Day tone:** a day is **Review & buffer** if Mercury is retrograde, a key planet (Mercury, Venus, Mars, Jupiter, Saturn) stations within ±2 days, or an eclipse falls within ±3 days. It is **Proceed with checks** if Mercury is in its shadow, Mars or Venus is retrograde, or an outer planet stations within ±2 days. Otherwise it is a **Clear window**. (Slow outer-planet retrograde is shown as background weather, not a red flag.)
 - **Prime windows** (for high-stakes, hard-to-reverse moves) are runs of days when Mercury is direct and out of shadow, no eclipse is within 3 days and no planet stations within 2 days. A prime window can still overlap Mars retrograde, so read the day's briefing — the calendar tells you both.
-- **Birthday reading:** only your birthday (9 Aug) is known, so the Birthday Portal is a **Leo Sun-sign reading**, not a full natal chart. It tracks what 2027 does to your birthday Sun at **16°29′ Leo** (Jupiter's closest pass on 13 Apr, the Saturn trine on 29 Mar, Saturn stationing retrograde on your birthday, the eclipses on the Leo/Aquarius axis). House references use a generic Leo-rising chart purely as orientation and are never used elsewhere in the planner. If you ever want a real natal reading, add your birth year, exact time and city.
+- **Birthday reading:** only your birthday (9 Aug, born 2000) is known, so the Birthday Portal is a **Leo Sun-sign reading**, not a full natal chart. It tracks what 2027 does to your birthday Sun at **16°29′ Leo** (Jupiter's closest pass on 13 Apr, the Saturn trine on 29 Mar, Saturn stationing retrograde on your birthday, the eclipses on the Leo/Aquarius axis). House references use a generic Leo-rising chart purely as orientation and are never used elsewhere in the planner. If you ever want a real natal reading, add your birth year, exact time and city.
 - **Key 2027 dates (IST)** used throughout:
   - Mercury retrograde: **9 Feb–3 Mar**, **10 Jun–5 Jul**, **7 Oct–28 Oct** (shadows: 26 Jan–13 Mar, 26 May–19 Jul, 24 Sep–13 Nov).
   - Mars retrograde: **10 Jan–1 Apr**. Venus is direct all year.
